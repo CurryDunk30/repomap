@@ -1,0 +1,9 @@
+{
+  "registryFile": "./repos.json",
+  "localStateFile": "./repo-local-state.json",
+  "defaultCloneDir": "./tmp_projects",
+  "output": {
+    "format": "json",
+    "pretty": true
+  }
+}

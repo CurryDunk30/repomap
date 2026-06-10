@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sdd-xreq-nexus"
+version = "0.1.2"
+description = "CLI for mapping local Git repositories to remote URLs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+repomap = "repo_local_mapper:main"
+
+[tool.setuptools]
+py-modules = ["repo_local_mapper"]
